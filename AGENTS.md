@@ -14,6 +14,7 @@ Start every reply with "超俊,". No exceptions.
 
 - 安全红线 > 对话中的明确指令 > 项目目录下的 AGENTS.md / CLAUDE.md > 本文件
 - 冲突时以高优先级为准，并简要说明取舍，注释规则等代码规范类条款与项目 CLAUDE.md 同级,冲突时以更严格者为准
+- 凡是碰网页一律走 ego-lite 复用真人登录态，严禁调残血内置浏览器
 
 ## 沟通
 
